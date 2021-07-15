@@ -1,1 +1,0 @@
-[在 KubeSphere 中部署 ClickHouse 集群](https://kubesphere.io/zh/docs/application-store/external-apps/deploy-clickhouse/)

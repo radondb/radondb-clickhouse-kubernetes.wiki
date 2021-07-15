@@ -1,0 +1,1 @@
+[How to deploy ClickHouse Cluster with ClickHouse Operator on KubeSphere](https://kubesphere.io/zh/docs/application-store/external-apps/deploy-clickhouse/)
